@@ -1,5 +1,5 @@
 
-public class SmartHome{
+public class SmartHomeMain{
     public static void main(String[] args) {
         
         System.out.println("=====DEVICES=====");
